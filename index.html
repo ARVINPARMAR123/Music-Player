@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="player">
+      <img id="cover" src="images/cover1.jpg" />
+
+      <h2 id="title">Song Title</h2>
+      <h4 id="artist">Artist Name</h4>
+
+      <audio id="audio"></audio>
+
+      <input type="range" id="progress" value="0" />
+
+      <div class="time">
+        <span id="currentTime">0:00</span>
+        <span id="duration">0:00</span>
+      </div>
+
+      <div class="controls">
+        <button id="prev">
+          <i class="fas fa-backward"></i>
+        </button>
+
+        <button id="play">
+          <i class="fas fa-play"></i>
+        </button>
+
+        <button id="next">
+          <i class="fas fa-forward"></i>
+        </button>
+      </div>
+
+      <div class="volume-container">
+        <i class="fas fa-volume-up"></i>
+
+        <input type="range" min="0" max="1" step="0.1" value="1" id="volume" />
+      </div>
+
+      <!-- Playlist -->
+
+      <div id="playlist"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
