@@ -2,24 +2,17 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <title>Music Player</title>
-
-    <!-- Font Awesome -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
-
-    <!-- CSS -->
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
     <div class="player">
-      <!-- Header -->
       <div class="header">
         <div>
           <h1>Music Player</h1>
@@ -31,7 +24,6 @@
         </button>
       </div>
 
-      <!-- Search -->
       <div class="search-box">
         <i class="fas fa-search"></i>
 
@@ -44,16 +36,12 @@
         <button id="searchBtn">Search</button>
       </div>
 
-      <!-- Loading -->
       <div id="loading" class="loading">
         <i class="fas fa-spinner fa-spin"></i>
         <span>Loading music...</span>
       </div>
 
-      <!-- Error -->
       <div id="errorMessage" class="error-message"></div>
-
-      <!-- Current Song -->
 
       <div class="now-playing">
         <div class="cover-container">
@@ -72,11 +60,7 @@
         <h4 id="artist">Please wait</h4>
       </div>
 
-      <!-- Audio -->
-
       <audio id="audio"></audio>
-
-      <!-- Progress -->
 
       <div class="progress-container">
         <input type="range" id="progress" min="0" max="100" value="0" />
@@ -87,8 +71,6 @@
           <span id="duration"> 0:00 </span>
         </div>
       </div>
-
-      <!-- Controls -->
 
       <div class="controls">
         <button id="prev" title="Previous">
@@ -104,15 +86,11 @@
         </button>
       </div>
 
-      <!-- Volume -->
-
       <div class="volume-container">
         <i id="volumeIcon" class="fas fa-volume-high"></i>
 
         <input type="range" min="0" max="1" step="0.01" value="1" id="volume" />
       </div>
-
-      <!-- Playlist Header -->
 
       <div class="playlist-header">
         <h3>
@@ -123,12 +101,8 @@
         <span id="songCount"> 0 songs </span>
       </div>
 
-      <!-- Playlist -->
-
       <div id="playlist"></div>
     </div>
-
-    <!-- JavaScript -->
 
     <script src="script.js"></script>
   </body>
